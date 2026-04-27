@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/File-TreeCreate"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "perl-File-TreeCreate",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-File-TreeCreate"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.0.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "d69e7e08391566e63b568b51b4ab3afbfc32a6b09d089c9957b22d95b7cfce84"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "9cc6ebd231aab53add9d34780c9692b5643636a839cdb8a0dbca279831a4e02d"
+        }
+      ],
+      "purl": "pkg:rpm/perl-File-TreeCreate@0.0.1-1",
+      "type": "library",
+      "version": "0.0.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "57686f10843be81affad185ae4131790ba0c4af36d2104d6fb69126528055267"
+        }
+      ],
+      "name": "File-TreeCreate-0.0.1.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/modules/by-module/File/File-TreeCreate-0.0.1.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "File-TreeCreate-0.0.1.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/File-TreeCreate"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "perl-File-TreeCreate",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-File-TreeCreate"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.0.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "d69e7e08391566e63b568b51b4ab3afbfc32a6b09d089c9957b22d95b7cfce84"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "9cc6ebd231aab53add9d34780c9692b5643636a839cdb8a0dbca279831a4e02d"
+        }
+      ],
+      "purl": "pkg:rpm/perl-File-TreeCreate@0.0.1-1",
+      "type": "library",
+      "version": "0.0.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

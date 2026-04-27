@@ -1,0 +1,107 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-file-treecreate:perl-file-treecreate:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "coreutils",
+      "perl",
+      "perl(Carp)",
+      "perl(File::Path)",
+      "perl(File::Spec)",
+      "perl(IO::Handle)",
+      "perl(IPC::Open3)",
+      "perl(Module::Build) >= 0.28",
+      "perl(Test::More) >= 0.88",
+      "perl(autodie)",
+      "perl(blib)",
+      "perl(strict)",
+      "perl(warnings)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-File-TreeCreate@0.0.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "9cc6ebd231aab53add9d34780c9692b5643636a839cdb8a0dbca279831a4e02d",
+  "metadata_format": 2,
+  "package_dir": "perl-File-TreeCreate",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-File-TreeCreate.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "File-TreeCreate-0.0.1.tar.gz",
+        "gost12": "d7d7dadf5fc5955c7a5a75e09602e65e0f327c597d061564abd0f4f533dd3425",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "File-TreeCreate-0.0.1.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/modules/by-module/File/File-TreeCreate-0.0.1.tar.gz",
+        "sha256": "57686f10843be81affad185ae4131790ba0c4af36d2104d6fb69126528055267",
+        "size": 11476,
+        "token": "https://cpan.metacpan.org/modules/by-module/File/File-TreeCreate-0.0.1.tar.gz",
+        "wanted": "File-TreeCreate-0.0.1.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.0.1-1",
+    "gost12": "49877c1e1a997fe12d1e9b43a3ce0d80c7a52f7f95f2038851d5b69840b7d488",
+    "license": "MIT",
+    "name_tag": "perl-File-TreeCreate",
+    "preprocessed_sha256": "c22075c6626a2ee03852a6aa076d134628c40710186763f0485b625d43bebcfd",
+    "release": "1",
+    "sha256": "d69e7e08391566e63b568b51b4ab3afbfc32a6b09d089c9957b22d95b7cfce84",
+    "summary": "Recursively create a directory tree",
+    "url": "https://metacpan.org/release/File-TreeCreate",
+    "version": "0.0.1"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}
